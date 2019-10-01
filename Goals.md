@@ -7,16 +7,20 @@
 ### Example: valid request
 
 #### Request
-```bash
+```http
 POST /v1/goals/
+```
+```json
 {
   "text": "some-goals"
 }
 ```
 
 #### Response
-```bash
+```http
 201 CREATED
+```
+```json
 {
   "created": "1970-01-01T12:34:56",
   "id": "69c0a292-6c33-4895-9a35-22e4448b187b",
@@ -25,13 +29,15 @@ POST /v1/goals/
 ```
 
 ## Goals List
-```bash
+```http
 GET /v1/goals/
 ```
 
 #### Response
-```bash
+```http
 200 OK
+```
+```json
 {
   "goals": [
     {
