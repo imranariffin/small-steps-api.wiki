@@ -1,6 +1,7 @@
 # Goals
 * [Create](#goals-create)
 * [List](#goals-list)
+* [Delete](#goals-delete)
 
 ## Goals Create
 
@@ -56,5 +57,29 @@ GET /v1/goals/
       "text": "some-goals-earliest"
     }
   ]
+}
+```
+
+## Goals Delete
+```http
+DELETE /v1/goals/<goal_id>/
+```
+
+#### Response
+```http
+200 OK
+```
+```json
+{
+  "datetime_deleted": "1970-01-01T12:34:56",
+  "id": "abcde-12345",
+}
+```
+```http
+400 BAD REQUEST
+```
+```json
+{
+  "goal_id": "Goal with id abcde-12345 not found"
 }
 ```
