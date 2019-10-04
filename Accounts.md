@@ -19,7 +19,7 @@ POST /v1/accounts/
 ```json
 {
   "id": "some-account-uuid",
-  "created": "1970-01-01T12:34:56",
+  "created": "1970-01-01T12:34:56"
 }
 ```
 ### Fail: device id already exist
