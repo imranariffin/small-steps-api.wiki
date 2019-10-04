@@ -14,7 +14,7 @@ POST /v1/accounts/
 ```
 ### Success: no existing device id
 ```http
-201 Created
+201 CREATED
 ```
 ```json
 {
@@ -24,7 +24,7 @@ POST /v1/accounts/
 ```
 ### Fail: device id already exist
 ```http
-400 Bad Request
+400 BAD REQUEST
 ```
 ```json
 {
