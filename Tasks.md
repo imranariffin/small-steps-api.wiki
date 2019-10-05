@@ -76,7 +76,7 @@ POST /v1/tasks/
 GET /v1/tasks/
 ```
 
-#### Response
+### Response
 ```http
 200 OK
 ```
